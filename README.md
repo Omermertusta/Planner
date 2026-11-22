@@ -11,12 +11,16 @@ Günlük görevleri planlamak, takvim üzerinden takip etmek için yapılan bir 
 
 ## Şu anki durum
 
-2. hafta: HTML ve CSS ile yapılmış 5 sayfa var:
+3. hafta sonu itibarıyla 5 sayfa var:
 - Ana Sayfa (`index.html`)
 - Görevlerim (`gorevler.html`)
 - Görev Ekle (`gorev-ekle.html`)
 - Takvim (`takvim.html`)
 - Hakkında (`hakkinda.html`)
+
+Yapılanlar:
+- 2. hafta: Takvim ve Hakkında sayfaları, menü, CSS düzeltmeleri
+- 3. hafta: görev ekleme formunun kontrolü, görevin localStorage'a kaydedilmesi
 
 Haftalık video sunumları: https://drive.google.com/drive/folders/1G1dnMlc2YIsUrm8JwPbU3kNlDWhh1euO?usp=sharing
 
@@ -39,6 +43,8 @@ git clone https://github.com/Omermertusta/Planner.git
 planner/
 ├── css/
 │   └── stil.css
+├── js/
+│   └── gorev-ekle.js
 ├── img/
 ├── index.html
 ├── gorevler.html

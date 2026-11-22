@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gorev Ekle - Planlayıcım</title>
     <link rel="stylesheet" href="css/stil.css">
+    <script src="js/gorev-ekle.js" defer></script>
 </head>
 <body>
     <header>
@@ -25,11 +26,11 @@
         <form id="gorevFormu">
             <p>
                 <label for="baslik">Gorev adi</label><br>
-                <input type="text" id="baslik" name="baslik" placeholder="Orn. Markete Git" required>
+                <input type="text" id="baslik" name="baslik" placeholder="Orn. Markete Git">
             </p>
             <p>
                 <label for="tarih">Tarih</label><br>
-                <input type="date" id="tarih" name="tarih" required>
+                <input type="date" id="tarih" name="tarih">
             </p>
             <p>
                 Oncelik:
@@ -44,6 +45,7 @@
                 <label for="aciklama">Aciklama</label><br>
                 <textarea id="aciklama" name="aciklama" rows="3" cols="40"></textarea>
             </p>
+            <p id="mesaj"></p>
             <button type="submit">Kaydet</button>
         </form>
     </main>
