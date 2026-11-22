@@ -114,7 +114,42 @@ button:hover {
     color: white;
 }
 
-/* ---------- Üst bölüm ve menü ---------- */
+/* buton */
+.buton {
+    display: inline-block;
+    padding: 10px 24px;
+    border-radius: 6px;
+    background-color: var(--vurgu-renk);
+    color: var(--ana-renk);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.buton:hover {
+    background-color: var(--ana-renk);
+    color: white;
+}
+
+/* bos satir */
+.bos {
+    text-align: center;
+    font-style: italic;
+}
+
+/* takvim */
+.takvim th,
+.takvim td {
+    width: 14%;
+    text-align: center;
+}
+
+.takvim td {
+    height: 70px;
+    vertical-align: top;
+    border: 1px solid var(--kenar);
+}
+
+/* ---------- Ust bolum ve menu ---------- */
 header {
     display: flex;
     align-items: center;
@@ -155,7 +190,7 @@ nav a.aktif {
     color: var(--ana-renk);
 }
 
-/* ---------- JavaScript'te kullanacağımız sınıflar ---------- */
+/* ---------- JavaScript'te kullanacagimiz siniflar ---------- */
 .tablo-kutu {
     overflow-x: auto;
 }
@@ -169,7 +204,7 @@ nav a.aktif {
     background-color: #FDECEC;
 }
 
-/* ---------- Telefon görünümü ---------- */
+/* ---------- Telefon gorunumu ---------- */
 @media (max-width: 600px) {
     header {
         flex-direction: column;

@@ -1,29 +1,31 @@
 # Planlayıcım
 
-Günlük görevleri planlamak, takvim üzerinden takip etmek  için yapılan bir planner web sitesi.
+Günlük görevleri planlamak, takvim üzerinden takip etmek için yapılan bir planner web sitesi.
 
 ## Kullanılan şeyler
 
 - HTML
 - CSS
-- JavaScript (sonra eklenecek)
-- Flask (sonra eklenecek)
-- PostgreSQL (sonra eklenecek)
+- JavaScript (3. haftadan itibaren)
+- localStorage (görevleri tarayıcıda saklamak için)
 
 ## Şu anki durum
 
-Proje şu an taslak aşamasında. Sadece HTML ve CSS ile yapılmış 3 sayfa var:
-- drive linki https://drive.google.com/drive/folders/1G1dnMlc2YIsUrm8JwPbU3kNlDWhh1euO?usp=sharing
+2. hafta: HTML ve CSS ile yapılmış 5 sayfa var:
 - Ana Sayfa (`index.html`)
 - Görevlerim (`gorevler.html`)
 - Görev Ekle (`gorev-ekle.html`)
+- Takvim (`takvim.html`)
+- Hakkında (`hakkinda.html`)
+
+Haftalık video sunumları: https://drive.google.com/drive/folders/1G1dnMlc2YIsUrm8JwPbU3kNlDWhh1euO?usp=sharing
 
 ## Nasıl çalıştırılır
 
 1. Depoyu bilgisayarına indir:
 
 ```
-git clone https://github.com/KULLANICI_ADIN/planner.git
+git clone https://github.com/Omermertusta/Planner.git
 ```
 
 2. Klasörün içine gir.
@@ -41,5 +43,7 @@ planner/
 ├── index.html
 ├── gorevler.html
 ├── gorev-ekle.html
+├── takvim.html
+├── hakkinda.html
 └── README.md
 ```

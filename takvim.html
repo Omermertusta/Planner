@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takvim - Planlayıcım</title>
+    <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+    <header>
+        <img src="img/logo.png" alt="Planlayıcım logosu" width="90">
+        <h1>Planlayıcım</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="gorevler.html">Gorevlerim</a></li>
+                <li><a href="gorev-ekle.html">Gorev Ekle</a></li>
+                <li><a href="takvim.html" class="aktif">Takvim</a></li>
+                <li><a href="hakkinda.html">Hakkinda</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Takvim</h2>
+        <p>Gorevler ve tatiller buraya gelecek.</p>
+        <div class="tablo-kutu">
+            <table class="takvim">
+                <caption id="ay"></caption>
+                <thead>
+                    <tr>
+                        <th>Pzt</th>
+                        <th>Sal</th>
+                        <th>Car</th>
+                        <th>Per</th>
+                        <th>Cum</th>
+                        <th>Cmt</th>
+                        <th>Paz</th>
+                    </tr>
+                </thead>
+                <tbody id="takvimGovde">
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Planlayıcım</p>
+    </footer>
+</body>
+</html>
