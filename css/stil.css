@@ -130,6 +130,11 @@ button:hover {
     color: white;
 }
 
+/* tablo buton */
+td button {
+    padding: 4px 10px;
+}
+
 /* bos satir */
 .bos {
     text-align: center;

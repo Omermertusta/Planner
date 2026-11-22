@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gorevlerim - Planlayıcım</title>
     <link rel="stylesheet" href="css/stil.css">
+    <script src="js/gorevler.js" defer></script>
 </head>
 <body>
     <header>
@@ -24,18 +25,19 @@
         <h2>Gorevlerim</h2>
         <div class="tablo-kutu">
             <table>
-                <caption>Bu Hafta</caption>
+                <caption>Tum gorevler</caption>
                 <thead>
                     <tr>
                         <th>Tarih</th>
                         <th>Gorev</th>
                         <th>Oncelik</th>
                         <th>Durum</th>
+                        <th>Islem</th>
                     </tr>
                 </thead>
-                <tbody>
+                <tbody id="gorevTablosu">
                     <tr>
-                        <td colspan="4" class="bos">Gorev eklenmedi</td>
+                        <td colspan="5" class="bos">Gorev eklenmedi</td>
                     </tr>
                 </tbody>
             </table>

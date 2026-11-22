@@ -1,3 +1,6 @@
+# Gecikme sebebi 
+Bu hafta geciken tüm görevleri aynı anda yapmaya çalıştım ondan biraz gecikti 
+
 # Planlayıcım
 
 Günlük görevleri planlamak, takvim üzerinden takip etmek için yapılan bir planner web sitesi.
@@ -11,7 +14,7 @@ Günlük görevleri planlamak, takvim üzerinden takip etmek için yapılan bir 
 
 ## Şu anki durum
 
-3. hafta sonu itibarıyla 5 sayfa var:
+4. hafta sonu itibarıyla 5 sayfa var:
 - Ana Sayfa (`index.html`)
 - Görevlerim (`gorevler.html`)
 - Görev Ekle (`gorev-ekle.html`)
@@ -21,6 +24,7 @@ Günlük görevleri planlamak, takvim üzerinden takip etmek için yapılan bir 
 Yapılanlar:
 - 2. hafta: Takvim ve Hakkında sayfaları, menü, CSS düzeltmeleri
 - 3. hafta: görev ekleme formunun kontrolü, görevin localStorage'a kaydedilmesi
+- 4. hafta: görevlerin tabloda gösterilmesi, silme ve tamamlandı olarak işaretleme
 
 Haftalık video sunumları: https://drive.google.com/drive/folders/1G1dnMlc2YIsUrm8JwPbU3kNlDWhh1euO?usp=sharing
 
@@ -44,7 +48,8 @@ planner/
 ├── css/
 │   └── stil.css
 ├── js/
-│   └── gorev-ekle.js
+│   ├── gorev-ekle.js
+│   └── gorevler.js
 ├── img/
 ├── index.html
 ├── gorevler.html
