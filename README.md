@@ -1,5 +1,5 @@
 # Gecikme sebebi 
-Bu hafta geciken tüm görevleri aynı anda yapmaya çalıştım ondan biraz gecikti 
+Bu hafta diş ameliyatı oldum. Kullandığım ağrı kesiciler uyku yaptığı için uyuyakaldım, teslimi bu yüzden geç yaptım.
 
 # Planlayıcım
 
@@ -14,7 +14,7 @@ Günlük görevleri planlamak, takvim üzerinden takip etmek için yapılan bir 
 
 ## Şu anki durum
 
-4. hafta sonu itibarıyla 5 sayfa var:
+5. hafta sonu itibarıyla 5 sayfa var:
 - Ana Sayfa (`index.html`)
 - Görevlerim (`gorevler.html`)
 - Görev Ekle (`gorev-ekle.html`)
@@ -25,6 +25,7 @@ Yapılanlar:
 - 2. hafta: Takvim ve Hakkında sayfaları, menü, CSS düzeltmeleri
 - 3. hafta: görev ekleme formunun kontrolü, görevin localStorage'a kaydedilmesi
 - 4. hafta: görevlerin tabloda gösterilmesi, silme ve tamamlandı olarak işaretleme
+- 5. hafta: görevi düzenleme, son tarihe göre renk (geçmiş kırmızı, bugün sarı, biten yeşil)
 
 Haftalık video sunumları: https://drive.google.com/drive/folders/1G1dnMlc2YIsUrm8JwPbU3kNlDWhh1euO?usp=sharing
 

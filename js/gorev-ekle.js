@@ -4,6 +4,23 @@ const tarih = document.querySelector("#tarih");
 const aciklama = document.querySelector("#aciklama");
 const mesaj = document.querySelector("#mesaj");
 
+let gorevler = JSON.parse(localStorage.getItem("gorevler"));
+if (gorevler === null) {
+    gorevler = [];
+}
+
+let sira = localStorage.getItem("duzenlenecek");
+localStorage.removeItem("duzenlenecek");
+
+if (sira !== null) {
+    sira = Number(sira);
+    baslik.value = gorevler[sira].baslik;
+    tarih.value = gorevler[sira].tarih;
+    aciklama.value = gorevler[sira].aciklama;
+    document.querySelector("#" + gorevler[sira].oncelik).checked = true;
+    document.querySelector("h2").textContent = "Gorevi Duzenle";
+}
+
 form.addEventListener("submit", function (olay) {
     olay.preventDefault();
 
@@ -19,11 +36,6 @@ form.addEventListener("submit", function (olay) {
     } else {
         const oncelik = document.querySelector("input[name='oncelik']:checked").value;
 
-        let gorevler = JSON.parse(localStorage.getItem("gorevler"));
-        if (gorevler === null) {
-            gorevler = [];
-        }
-
         const gorev = {
             baslik: baslik.value,
             tarih: tarih.value,
@@ -32,10 +44,18 @@ form.addEventListener("submit", function (olay) {
             bitti: false
         };
 
-        gorevler.push(gorev);
-        localStorage.setItem("gorevler", JSON.stringify(gorevler));
+        if (sira === null) {
+            gorevler.push(gorev);
+            mesaj.textContent = "Gorev kaydedildi";
+        } else {
+            gorev.bitti = gorevler[sira].bitti;
+            gorevler[sira] = gorev;
+            mesaj.textContent = "Gorev guncellendi";
+            sira = null;
+            document.querySelector("h2").textContent = "Gorev Ekle";
+        }
 
-        mesaj.textContent = "Gorev kaydedildi";
+        localStorage.setItem("gorevler", JSON.stringify(gorevler));
         form.reset();
     }
 });

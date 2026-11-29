@@ -209,6 +209,20 @@ nav a.aktif {
     background-color: #FDECEC;
 }
 
+/* son tarih renkleri */
+tbody tr.gecmis {
+    background-color: #FDECEC;
+}
+
+tbody tr.bugun {
+    background-color: #FFF4D6;
+}
+
+tbody tr.tamam {
+    background-color: #E7F6EC;
+    color: gray;
+}
+
 /* ---------- Telefon gorunumu ---------- */
 @media (max-width: 600px) {
     header {
