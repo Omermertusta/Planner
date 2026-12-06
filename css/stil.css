@@ -3,12 +3,13 @@
 }
 
 :root {
-    --ana-renk: #0b0d11;
-    --vurgu-renk: #fc1111;
+    --ana-renk: #243447;
+    --vurgu-renk: #B8443C;
     --baglanti-renk: #1D7066;
-    --zemin: #F2F4F7;
-    --metin: #1F2937;
-    --kenar: #D0D5DD;
+    --zemin: #F6F4F0;
+    --metin: #2B2F36;
+    --kenar: #DDD8D0;
+    --kose: 8px;
 }
 
 body {
@@ -22,10 +23,11 @@ body {
 
 main {
     max-width: 960px;
-    margin: 24px auto;
-    padding: 24px;
+    margin: 32px auto;
+    padding: 32px;
     background-color: white;
-    border-radius: 12px;
+    border: 1px solid var(--kenar);
+    border-radius: var(--kose);
 }
 
 h1, h2 {
@@ -34,6 +36,10 @@ h1, h2 {
 
 h2 {
     font-size: 1.4rem;
+}
+
+main h2:first-child {
+    margin-top: 0;
 }
 
 a {
@@ -52,6 +58,8 @@ a:hover {
 footer {
     text-align: center;
     font-size: 0.9rem;
+    color: gray;
+    padding: 16px;
 }
 
 /* ---------- Tablo ---------- */
@@ -67,7 +75,7 @@ caption {
 }
 
 th, td {
-    padding: 10px 12px;
+    padding: 12px 16px;
     text-align: left;
     border-bottom: 1px solid var(--kenar);
 }
@@ -75,6 +83,8 @@ th, td {
 th {
     background-color: var(--ana-renk);
     color: white;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
 }
 
 tbody tr:nth-child(even) {
@@ -85,9 +95,9 @@ tbody tr:nth-child(even) {
 input, select, textarea {
     width: 100%;
     max-width: 400px;
-    padding: 8px 10px;
+    padding: 8px 12px;
     border: 1px solid var(--kenar);
-    border-radius: 6px;
+    border-radius: var(--kose);
     font: inherit;
 }
 
@@ -100,11 +110,12 @@ input:focus, select:focus, textarea:focus {
 }
 
 button {
-    padding: 10px 24px;
+    padding: 8px 24px;
     border: none;
-    border-radius: 6px;
+    border-radius: var(--kose);
     background-color: var(--vurgu-renk);
-    color: var(--ana-renk);
+    color: white;
+    font-size: 1rem;
     font-weight: bold;
     cursor: pointer;
 }
@@ -117,10 +128,10 @@ button:hover {
 /* buton */
 .buton {
     display: inline-block;
-    padding: 10px 24px;
-    border-radius: 6px;
+    padding: 8px 24px;
+    border-radius: var(--kose);
     background-color: var(--vurgu-renk);
-    color: var(--ana-renk);
+    color: white;
     font-weight: bold;
     text-decoration: none;
 }
@@ -132,7 +143,7 @@ button:hover {
 
 /* tablo buton */
 td button {
-    padding: 4px 10px;
+    padding: 4px 12px;
 }
 
 /* bos satir */
@@ -154,18 +165,53 @@ td button {
     border: 1px solid var(--kenar);
 }
 
+/* ana sayfa */
+#giris {
+    text-align: center;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--kenar);
+}
+
+#giris h2 {
+    font-size: 2rem;
+}
+
+#ozellikler h2 {
+    margin-top: 24px;
+}
+
+#ozellikler ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    padding: 0;
+    list-style: none;
+}
+
+#ozellikler li {
+    padding: 16px;
+    border: 1px solid var(--kenar);
+    border-radius: var(--kose);
+    background-color: var(--zemin);
+}
+
 /* ---------- Ust bolum ve menu ---------- */
 header {
     display: flex;
     align-items: center;
     gap: 16px;
-    padding: 12px 24px;
+    padding: 8px 32px;
     background-color: var(--ana-renk);
+}
+
+header img {
+    width: 56px;
+    border-radius: var(--kose);
 }
 
 header h1 {
     margin: 0;
-    font-size: 1.4rem;
+    font-size: 1.3rem;
     color: white;
 }
 
@@ -183,8 +229,8 @@ nav ul {
 
 nav a {
     display: block;
-    padding: 8px 14px;
-    border-radius: 6px;
+    padding: 8px 16px;
+    border-radius: var(--kose);
     color: white;
     text-decoration: none;
 }
@@ -192,7 +238,7 @@ nav a {
 nav a:hover,
 nav a.aktif {
     background-color: var(--vurgu-renk);
-    color: var(--ana-renk);
+    color: white;
 }
 
 /* ---------- JavaScript'te kullanacagimiz siniflar ---------- */
@@ -223,19 +269,41 @@ tbody tr.tamam {
     color: gray;
 }
 
+/* filtre */
+.filtre {
+    display: flex;
+    gap: 16px;
+}
+
+.filtre p {
+    flex: 1;
+    margin-top: 0;
+}
+
+.filtre input,
+.filtre select {
+    max-width: none;
+}
+
 /* ---------- Telefon gorunumu ---------- */
 @media (max-width: 600px) {
     header {
-        flex-direction: column;
-        align-items: flex-start;
+        flex-wrap: wrap;
+        padding: 8px 16px;
     }
 
     nav {
+        width: 100%;
         margin-left: 0;
     }
 
     nav ul {
         flex-wrap: wrap;
+    }
+
+    .filtre {
+        flex-direction: column;
+        gap: 0;
     }
 
     main {

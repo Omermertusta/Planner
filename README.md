@@ -1,6 +1,3 @@
-# Gecikme sebebi 
-Bu hafta diş ameliyatı oldum. Kullandığım ağrı kesiciler uyku yaptığı için uyuyakaldım, teslimi bu yüzden geç yaptım.
-
 # Planlayıcım
 
 Günlük görevleri planlamak, takvim üzerinden takip etmek için yapılan bir planner web sitesi.
@@ -14,7 +11,7 @@ Günlük görevleri planlamak, takvim üzerinden takip etmek için yapılan bir 
 
 ## Şu anki durum
 
-5. hafta sonu itibarıyla 5 sayfa var:
+6. hafta sonu itibarıyla 5 sayfa var:
 - Ana Sayfa (`index.html`)
 - Görevlerim (`gorevler.html`)
 - Görev Ekle (`gorev-ekle.html`)
@@ -26,6 +23,7 @@ Yapılanlar:
 - 3. hafta: görev ekleme formunun kontrolü, görevin localStorage'a kaydedilmesi
 - 4. hafta: görevlerin tabloda gösterilmesi, silme ve tamamlandı olarak işaretleme
 - 5. hafta: görevi düzenleme, son tarihe göre renk (geçmiş kırmızı, bugün sarı, biten yeşil)
+- 6. hafta: Görevlerim sayfasında görev adına göre arama ve duruma göre filtre (Bekliyor, Bugün, Gecikti, Bitti); ana sayfa ve genel görünüş düzenlendi
 
 Haftalık video sunumları: https://drive.google.com/drive/folders/1G1dnMlc2YIsUrm8JwPbU3kNlDWhh1euO?usp=sharing
 
@@ -59,3 +57,7 @@ planner/
 ├── hakkinda.html
 └── README.md
 ```
+
+## Not
+
+Site yapılırken kodları anlamak, hataları bulmak ve tasarımı düzenlemek için Claude'dan (yapay zekâ asistanı) yardım alındı.
