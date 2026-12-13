@@ -8,10 +8,11 @@ Günlük görevleri planlamak, takvim üzerinden takip etmek için yapılan bir 
 - CSS
 - JavaScript (3. haftadan itibaren)
 - localStorage (görevleri tarayıcıda saklamak için)
+- Nager.Date API (resmi tatiller, 7. haftadan itibaren, `fetch` ile)
 
 ## Şu anki durum
 
-6. hafta sonu itibarıyla 5 sayfa var:
+7. hafta sonu itibarıyla 5 sayfa var:
 - Ana Sayfa (`index.html`)
 - Görevlerim (`gorevler.html`)
 - Görev Ekle (`gorev-ekle.html`)
@@ -24,6 +25,7 @@ Yapılanlar:
 - 4. hafta: görevlerin tabloda gösterilmesi, silme ve tamamlandı olarak işaretleme
 - 5. hafta: görevi düzenleme, son tarihe göre renk (geçmiş kırmızı, bugün sarı, biten yeşil)
 - 6. hafta: Görevlerim sayfasında görev adına göre arama ve duruma göre filtre (Bekliyor, Bugün, Gecikti, Bitti); ana sayfa ve genel görünüş düzenlendi
+- 7. hafta: Takvim sayfası JavaScript ile her ay için kendiliğinden oluşuyor; görevler son tarihlerinin olduğu güne, Türkiye'nin resmi tatilleri Nager.Date API'den çekilip ilgili güne yazılıyor; Önceki/Sonraki düğmeleriyle aylar arasında geçiliyor, bugün sarı görünüyor
 
 Haftalık video sunumları: https://drive.google.com/drive/folders/1G1dnMlc2YIsUrm8JwPbU3kNlDWhh1euO?usp=sharing
 
@@ -38,7 +40,7 @@ git clone https://github.com/Omermertusta/Planner.git
 2. Klasörün içine gir.
 3. `index.html` dosyasını tarayıcıda aç.
 
-Şimdilik başka bir şey kurmaya gerek yok.
+Başka bir şey kurmaya gerek yok. Takvimdeki resmi tatiller için internet bağlantısı gerekir.
 
 ## Klasör yapısı
 
@@ -48,7 +50,8 @@ planner/
 │   └── stil.css
 ├── js/
 │   ├── gorev-ekle.js
-│   └── gorevler.js
+│   ├── gorevler.js
+│   └── takvim.js
 ├── img/
 ├── index.html
 ├── gorevler.html
@@ -60,4 +63,4 @@ planner/
 
 ## Not
 
-Site yapılırken kodları anlamak, hataları bulmak ve tasarımı düzenlemek için Claude'dan (yapay zekâ asistanı) yardım alındı.
+Site yapılırken kodları anlamak, hataları bulmak ve tasarımı düzenlemek için Claude'dan (yapay zekâ asistanı) yardım alındı. 7. haftanın takvim kodu yapay zekâ yardımı ile yapılmıştır.

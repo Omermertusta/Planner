@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Takvim - Planlayıcım</title>
     <link rel="stylesheet" href="css/stil.css">
+    <script src="js/takvim.js" defer></script>
 </head>
 <body>
     <header>
@@ -22,7 +23,11 @@
     </header>
     <main>
         <h2>Takvim</h2>
-        <p>Gorevler ve tatiller buraya gelecek.</p>
+        <p id="bilgi">Gorevlerin son tarihleri ve resmi tatiller. Tatiller Nager.Date sitesinden geliyor.</p>
+        <div class="takvim-ust">
+            <button id="onceki">Onceki</button>
+            <button id="sonraki">Sonraki</button>
+        </div>
         <div class="tablo-kutu">
             <table class="takvim">
                 <caption id="ay"></caption>
