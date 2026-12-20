@@ -12,11 +12,12 @@ Günlük görevleri planlamak, takvim üzerinden takip etmek için yapılan bir 
 
 ## Şu anki durum
 
-7. hafta sonu itibarıyla 5 sayfa var:
+8. hafta sonu itibarıyla 6 sayfa var:
 - Ana Sayfa (`index.html`)
 - Görevlerim (`gorevler.html`)
 - Görev Ekle (`gorev-ekle.html`)
 - Takvim (`takvim.html`)
+- İstatistik (`istatistik.html`)
 - Hakkında (`hakkinda.html`)
 
 Yapılanlar:
@@ -26,6 +27,7 @@ Yapılanlar:
 - 5. hafta: görevi düzenleme, son tarihe göre renk (geçmiş kırmızı, bugün sarı, biten yeşil)
 - 6. hafta: Görevlerim sayfasında görev adına göre arama ve duruma göre filtre (Bekliyor, Bugün, Gecikti, Bitti); ana sayfa ve genel görünüş düzenlendi
 - 7. hafta: Takvim sayfası JavaScript ile her ay için kendiliğinden oluşuyor; görevler son tarihlerinin olduğu güne, Türkiye'nin resmi tatilleri Nager.Date API'den çekilip ilgili güne yazılıyor; Önceki/Sonraki düğmeleriyle aylar arasında geçiliyor, bugün sarı görünüyor; logo sitenin renklerine uygun yenilendi
+- 8. hafta: İstatistik sayfası (toplam, biten, bekleyen ve süresi geçen görev sayısı); her sayfanın menüsüne karanlık mod düğmesi, seçilen mod localStorage'da saklanıyor
 
 Haftalık video sunumları: https://drive.google.com/drive/folders/1G1dnMlc2YIsUrm8JwPbU3kNlDWhh1euO?usp=sharing
 
@@ -51,16 +53,19 @@ planner/
 ├── js/
 │   ├── gorev-ekle.js
 │   ├── gorevler.js
-│   └── takvim.js
+│   ├── istatistik.js
+│   ├── takvim.js
+│   └── tema.js
 ├── img/
 ├── index.html
 ├── gorevler.html
 ├── gorev-ekle.html
 ├── takvim.html
+├── istatistik.html
 ├── hakkinda.html
 └── README.md
 ```
 
 ## Not
 
-Site yapılırken kodları anlamak, hataları bulmak ve tasarımı düzenlemek için Claude'dan (yapay zekâ asistanı) yardım alındı. 7. haftanın takvim kodu yapay zekâ yardımı ile yapılmıştır. Logo yapay zekâ (Gemini) ile üretilmiştir.
+Site yapılırken kodları anlamak, hataları bulmak ve tasarımı düzenlemek için Claude'dan (yapay zekâ asistanı) yardım alındı. 7. haftanın takvim kodu ve 8. haftanın istatistik ve karanlık mod kodu yapay zekâ yardımı ile yapılmıştır. Logo yapay zekâ (Gemini) ile üretilmiştir.

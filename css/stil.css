@@ -225,6 +225,41 @@ td button {
     background-color: var(--zemin);
 }
 
+/* istatistik */
+.sayilar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    padding: 0;
+    list-style: none;
+}
+
+.sayilar li {
+    padding: 16px;
+    border: 1px solid var(--kenar);
+    border-radius: var(--kose);
+    background-color: var(--zemin);
+    text-align: center;
+}
+
+.sayilar strong {
+    display: block;
+    font-size: 2.5rem;
+    color: var(--ana-renk);
+}
+
+.sayilar li.biten {
+    background-color: #E7F6EC;
+}
+
+.sayilar li.bekleyen {
+    background-color: #FFF4D6;
+}
+
+.sayilar li.geciken {
+    background-color: #FDECEC;
+}
+
 /* ---------- Ust bolum ve menu ---------- */
 header {
     display: flex;
@@ -269,6 +304,10 @@ nav a:hover,
 nav a.aktif {
     background-color: var(--vurgu-renk);
     color: white;
+}
+
+header button:hover {
+    background-color: var(--baglanti-renk);
 }
 
 /* ---------- JavaScript'te kullanacagimiz siniflar ---------- */
@@ -351,3 +390,45 @@ tbody tr.tamam {
     }
 }
 
+/* ---------- Karanlik mod ---------- */
+body.karanlik {
+    --zemin: #151C26;
+    --metin: #E6E3DD;
+    --kenar: #3A4656;
+    --baglanti-renk: #5FB3A8;
+}
+
+body.karanlik main,
+body.karanlik .takvim tbody tr {
+    background-color: #1E2835;
+}
+
+body.karanlik h2,
+body.karanlik .sayilar strong {
+    color: #E6E3DD;
+}
+
+body.karanlik tbody tr.gecmis,
+body.karanlik .sayilar li.geciken {
+    background-color: #4A2626;
+}
+
+body.karanlik tbody tr.bugun,
+body.karanlik .takvim td.bugun,
+body.karanlik .sayilar li.bekleyen {
+    background-color: #4A3F1E;
+}
+
+body.karanlik tbody tr.tamam,
+body.karanlik .takvim .gorev,
+body.karanlik .sayilar li.biten {
+    background-color: #1F3A2A;
+}
+
+body.karanlik tbody tr.tamam {
+    color: #9AA5A0;
+}
+
+body.karanlik .takvim .tatil {
+    color: #E07A70;
+}
