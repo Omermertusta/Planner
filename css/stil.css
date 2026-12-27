@@ -3,66 +3,90 @@
 }
 
 :root {
-    --ana-renk: #243447;
-    --vurgu-renk: #B8443C;
-    --baglanti-renk: #1D7066;
-    --zemin: #F6F4F0;
-    --metin: #2B2F36;
-    --kenar: #DDD8D0;
-    --kose: 8px;
+    --ana-renk: #3B2A5C;
+    --vurgu-renk: #D9572B;
+    --zemin: white;
+    --metin: #222222;
+    --kenar: #BBBBBB;
+    --kirmizi: #FDECEC;
+    --sari: #FFF4D6;
+    --yesil: #E7F6EC;
 }
 
 body {
-    font-family: "Segoe UI", Arial, sans-serif;
-    font-size: 1rem;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 16px;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 0.9rem;
     line-height: 1.6;
     color: var(--metin);
     background-color: var(--zemin);
-    margin: 0;
 }
 
 main {
-    max-width: 960px;
-    margin: 32px auto;
-    padding: 32px;
-    background-color: white;
-    border: 1px solid var(--kenar);
-    border-radius: var(--kose);
+    padding: 24px 0;
 }
 
-h1, h2 {
+h1, h2, a {
     color: var(--ana-renk);
 }
 
-h2 {
-    font-size: 1.4rem;
-}
-
-main h2:first-child {
-    margin-top: 0;
-}
-
-a {
-    color: var(--baglanti-renk);
-}
-
-a:hover {
+a:hover, .vurgu {
     color: var(--vurgu-renk);
-}
-
-.vurgu {
-    color: var(--vurgu-renk);
-    font-weight: bold;
 }
 
 footer {
-    text-align: center;
-    font-size: 0.9rem;
-    color: gray;
-    padding: 16px;
+    padding: 16px 0;
+    border-top: 1px solid var(--kenar);
+    font-size: 0.8rem;
+}
+
+/* ---------- Ust bolum ve menu ---------- */
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    padding: 16px 0;
+    border-bottom: 2px solid var(--ana-renk);
+}
+
+header img {
+    width: 56px;
+}
+
+header h1 {
+    margin: 0 auto 0 0;
+    font-size: 1.5rem;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 4px 6px;
+}
+
+nav a.aktif {
+    background-color: var(--ana-renk);
+    color: white;
+    text-decoration: none;
 }
 
 /* ---------- Tablo ---------- */
+.tablo-kutu {
+    overflow-x: auto;
+}
+
 table {
     width: 100%;
     border-collapse: collapse;
@@ -71,90 +95,94 @@ table {
 caption {
     text-align: left;
     font-weight: bold;
-    margin-bottom: 8px;
 }
 
 th, td {
-    padding: 12px 16px;
+    padding: 10px;
     text-align: left;
     border-bottom: 1px solid var(--kenar);
 }
 
 th {
-    background-color: var(--ana-renk);
-    color: white;
-    font-size: 0.9rem;
-    letter-spacing: 1px;
+    border-bottom: 2px solid var(--metin);
 }
 
-tbody tr:nth-child(even) {
-    background-color: var(--zemin);
+.bos {
+    text-align: center;
+}
+
+.gecmis, .geciken {
+    background-color: var(--kirmizi);
+}
+
+.bugun, .bekleyen {
+    background-color: var(--sari);
+}
+
+.tamam, .biten {
+    background-color: var(--yesil);
 }
 
 /* ---------- Form ---------- */
 input, select, textarea {
     width: 100%;
     max-width: 400px;
-    padding: 8px 12px;
+    padding: 8px;
     border: 1px solid var(--kenar);
-    border-radius: var(--kose);
     font: inherit;
+    color: var(--metin);
+    background-color: var(--zemin);
 }
 
-input[type="radio"], input[type="checkbox"] {
+input[type="radio"] {
     width: auto;
 }
 
-input:focus, select:focus, textarea:focus {
-    outline: 2px solid var(--vurgu-renk);
+.hata {
+    border-color: red;
 }
 
-button {
-    padding: 8px 24px;
-    border: none;
-    border-radius: var(--kose);
-    background-color: var(--vurgu-renk);
-    color: white;
-    font-size: 1rem;
-    font-weight: bold;
+button, .buton {
+    display: inline-block;
+    padding: 5px 14px;
+    border: 2px solid var(--ana-renk);
+    font: inherit;
+    color: var(--ana-renk);
+    background-color: var(--zemin);
+    text-decoration: none;
     cursor: pointer;
 }
 
-button:hover {
-    background-color: var(--ana-renk);
-    color: white;
+button:hover, .buton:hover {
+    border-color: var(--vurgu-renk);
+    color: var(--vurgu-renk);
 }
 
-/* buton */
-.buton {
-    display: inline-block;
-    padding: 8px 24px;
-    border-radius: var(--kose);
-    background-color: var(--vurgu-renk);
-    color: white;
-    font-weight: bold;
-    text-decoration: none;
+td small {
+    display: block;
 }
 
-.buton:hover {
-    background-color: var(--ana-renk);
-    color: white;
-}
-
-/* tablo buton */
 td button {
-    padding: 4px 12px;
+    padding: 2px 8px;
 }
 
-/* bos satir */
-.bos {
-    text-align: center;
-    font-style: italic;
+.filtre {
+    display: flex;
+    gap: 16px;
 }
 
-/* takvim */
-.takvim th,
-.takvim td {
+.filtre p {
+    flex: 1;
+}
+
+/* ---------- Takvim ---------- */
+.takvim-ust {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.takvim th, .takvim td {
     width: 14%;
     text-align: center;
 }
@@ -165,68 +193,21 @@ td button {
     border: 1px solid var(--kenar);
 }
 
-.takvim tbody tr {
-    background-color: white;
-}
-
-.takvim td.bugun {
-    background-color: #FFF4D6;
-}
-
 .takvim p {
     margin: 4px 0 0;
-    font-size: 0.8rem;
-    line-height: 1.3;
+    font-size: 0.7rem;
 }
 
-.takvim .tatil {
+.tatil {
     color: var(--vurgu-renk);
 }
 
-.takvim .gorev {
-    padding: 2px 4px;
-    border-radius: 4px;
-    background-color: #E7F6EC;
+.gorev {
+    background-color: var(--yesil);
 }
 
-.takvim-ust {
-    display: flex;
-    justify-content: space-between;
-    margin-bottom: 16px;
-}
-
-/* ana sayfa */
-#giris {
-    text-align: center;
-    padding-bottom: 24px;
-    border-bottom: 1px solid var(--kenar);
-}
-
-#giris h2 {
-    font-size: 2rem;
-}
-
-#ozellikler h2 {
-    margin-top: 24px;
-}
-
-#ozellikler ul {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 16px;
-    padding: 0;
-    list-style: none;
-}
-
-#ozellikler li {
-    padding: 16px;
-    border: 1px solid var(--kenar);
-    border-radius: var(--kose);
-    background-color: var(--zemin);
-}
-
-/* istatistik */
-.sayilar {
+/* ---------- Ana sayfa ve istatistik ---------- */
+#ozellikler ul, .sayilar {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
     gap: 16px;
@@ -234,201 +215,53 @@ td button {
     list-style: none;
 }
 
-.sayilar li {
-    padding: 16px;
+#ozellikler li, .sayilar li {
+    padding: 12px;
     border: 1px solid var(--kenar);
-    border-radius: var(--kose);
-    background-color: var(--zemin);
-    text-align: center;
 }
 
 .sayilar strong {
     display: block;
-    font-size: 2.5rem;
-    color: var(--ana-renk);
-}
-
-.sayilar li.biten {
-    background-color: #E7F6EC;
-}
-
-.sayilar li.bekleyen {
-    background-color: #FFF4D6;
-}
-
-.sayilar li.geciken {
-    background-color: #FDECEC;
-}
-
-/* ---------- Ust bolum ve menu ---------- */
-header {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    padding: 8px 32px;
-    background-color: var(--ana-renk);
-}
-
-header img {
-    width: 56px;
-    border-radius: var(--kose);
-}
-
-header h1 {
-    margin: 0;
-    font-size: 1.3rem;
-    color: white;
-}
-
-nav {
-    margin-left: auto;
-}
-
-nav ul {
-    display: flex;
-    gap: 8px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-nav a {
-    display: block;
-    padding: 8px 16px;
-    border-radius: var(--kose);
-    color: white;
-    text-decoration: none;
-}
-
-nav a:hover,
-nav a.aktif {
-    background-color: var(--vurgu-renk);
-    color: white;
-}
-
-header button:hover {
-    background-color: var(--baglanti-renk);
-}
-
-/* ---------- JavaScript'te kullanacagimiz siniflar ---------- */
-.tablo-kutu {
-    overflow-x: auto;
-}
-
-.gizli {
-    display: none;
-}
-
-.hata {
-    border-color: #B42318;
-    background-color: #FDECEC;
-}
-
-/* son tarih renkleri */
-tbody tr.gecmis {
-    background-color: #FDECEC;
-}
-
-tbody tr.bugun {
-    background-color: #FFF4D6;
-}
-
-tbody tr.tamam {
-    background-color: #E7F6EC;
-    color: gray;
-}
-
-/* filtre */
-.filtre {
-    display: flex;
-    gap: 16px;
-}
-
-.filtre p {
-    flex: 1;
-    margin-top: 0;
-}
-
-.filtre input,
-.filtre select {
-    max-width: none;
+    font-size: 2rem;
 }
 
 /* ---------- Telefon gorunumu ---------- */
 @media (max-width: 600px) {
     header {
-        flex-wrap: wrap;
-        padding: 8px 16px;
-    }
-
-    nav {
-        width: 100%;
-        margin-left: 0;
-    }
-
-    nav ul {
-        flex-wrap: wrap;
+        justify-content: flex-start;
     }
 
     .filtre {
-        flex-direction: column;
-        gap: 0;
+        display: block;
     }
 
-    main {
-        margin: 12px;
-        padding: 16px;
-    }
-
-    .takvim th,
-    .takvim td {
+    th, td {
         padding: 4px;
+        font-size: 0.75rem;
     }
 
-    .takvim p {
-        font-size: 0.7rem;
+    td button {
+        padding: 2px 4px;
     }
 }
 
 /* ---------- Karanlik mod ---------- */
 body.karanlik {
-    --zemin: #151C26;
-    --metin: #E6E3DD;
-    --kenar: #3A4656;
-    --baglanti-renk: #5FB3A8;
+    color-scheme: dark;
+    --ana-renk: #C9B8EE;
+    --vurgu-renk: #F08A62;
+    --zemin: #1E1A26;
+    --metin: #E8E4EE;
+    --kenar: #55496B;
+    --kirmizi: #4A2626;
+    --sari: #4A3F1E;
+    --yesil: #1F3A2A;
 }
 
-body.karanlik main,
-body.karanlik .takvim tbody tr {
-    background-color: #1E2835;
+body.karanlik nav a.aktif {
+    color: #1E1A26;
 }
 
-body.karanlik h2,
-body.karanlik .sayilar strong {
-    color: #E6E3DD;
-}
-
-body.karanlik tbody tr.gecmis,
-body.karanlik .sayilar li.geciken {
-    background-color: #4A2626;
-}
-
-body.karanlik tbody tr.bugun,
-body.karanlik .takvim td.bugun,
-body.karanlik .sayilar li.bekleyen {
-    background-color: #4A3F1E;
-}
-
-body.karanlik tbody tr.tamam,
-body.karanlik .takvim .gorev,
-body.karanlik .sayilar li.biten {
-    background-color: #1F3A2A;
-}
-
-body.karanlik tbody tr.tamam {
-    color: #9AA5A0;
-}
-
-body.karanlik .takvim .tatil {
-    color: #E07A70;
+body.karanlik header img {
+    filter: invert(1) hue-rotate(180deg);
 }

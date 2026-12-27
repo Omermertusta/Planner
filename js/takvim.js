@@ -1,6 +1,7 @@
 const ayBasligi = document.querySelector("#ay");
 const govde = document.querySelector("#takvimGovde");
 const bilgi = document.querySelector("#bilgi");
+const bilgiYazisi = bilgi.textContent;
 const oncekiDugme = document.querySelector("#onceki");
 const sonrakiDugme = document.querySelector("#sonraki");
 
@@ -26,6 +27,10 @@ function ikiHane(sayi) {
 }
 
 const bugun = simdi.getFullYear() + "-" + ikiHane(simdi.getMonth() + 1) + "-" + ikiHane(simdi.getDate());
+
+function temizle(yazi) {
+    return yazi.replaceAll("<", "&lt;");
+}
 
 function takvimiCiz() {
     ayBasligi.textContent = aylar[ay] + " " + yil;
@@ -56,7 +61,7 @@ function takvimiCiz() {
 
         for (let i = 0; i < gorevler.length; i++) {
             if (gorevler[i].tarih === tarih) {
-                hucre = hucre + '<p class="gorev">' + gorevler[i].baslik + "</p>";
+                hucre = hucre + '<p class="gorev">' + temizle(gorevler[i].baslik) + "</p>";
             }
         }
 
@@ -89,9 +94,11 @@ function tatilleriGetir() {
         })
         .then(function (veri) {
             tatiller = veri;
+            bilgi.textContent = bilgiYazisi;
             takvimiCiz();
         })
         .catch(function () {
+            tatilYili = 0;
             bilgi.textContent = "Tatiller yuklenemedi, internet baglantisini kontrol et.";
         });
 }

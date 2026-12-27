@@ -27,7 +27,7 @@ form.addEventListener("submit", function (olay) {
     baslik.classList.remove("hata");
     tarih.classList.remove("hata");
 
-    if (baslik.value === "") {
+    if (baslik.value.trim() === "") {
         baslik.classList.add("hata");
         mesaj.textContent = "Gorev adini yaz";
     } else if (tarih.value === "") {
